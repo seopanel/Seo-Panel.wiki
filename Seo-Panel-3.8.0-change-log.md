@@ -1,6 +1,6 @@
-Change Log 
+# Change Log 
 
-New Features
+## New Features
 
 1) User type manager - Now you can create your own user type with website and keyword limit for a user.
 Also using membership subscription plugin we can implement subscription payment system.
@@ -13,7 +13,7 @@ http://www.seopanel.in/plugin/l/65/membership-subscription/
 
 4) Bulk website import feature
 
-Updates
+## Updates
 
 1) Google first result is not showing in keyword postion reports
 
