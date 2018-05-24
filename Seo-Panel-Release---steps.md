@@ -15,4 +15,4 @@ languages
 
 ### Remove texts changes from upgrade.sql
 
-
+### copy Quick web proxy plugin before creating seo panel zip file
