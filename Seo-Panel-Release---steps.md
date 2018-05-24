@@ -13,5 +13,6 @@ languages
 
 ### Copy changes from upgrade.sql to seopanel.sql
 
+### Remove texts changes from upgrade.sql
 
 
