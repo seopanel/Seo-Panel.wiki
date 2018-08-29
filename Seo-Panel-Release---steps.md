@@ -16,3 +16,7 @@ languages
 ### Remove texts changes from upgrade.sql
 
 ### copy Quick web proxy plugin before creating seo panel zip file
+
+### add old seo panel version in file
+
+seopanel/install/install.class.php   +545
