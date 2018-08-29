@@ -1,8 +1,8 @@
 ### Copy template changes from classic to simple theme
 
-`cd seopanel/themes`
+    cd seopanel/themes
 
-`cp -r classic/views/* simple/views/`
+    cp -r classic/views/* simple/views/
 
 
 ### Export language tables from translator
@@ -20,3 +20,7 @@ languages
 ### add old seo panel version in file
 
 seopanel/install/install.class.php   +545
+
+### Remove .git files
+
+    rm -rf `find . -iname ".git*"`
