@@ -7,9 +7,9 @@
 
 ### Export language tables from translator
 
-texts
-translators
-languages
+`texts`
+`translators`
+`languages`
 
 ### Copy changes from upgrade.sql to seopanel.sql
 
