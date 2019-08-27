@@ -26,7 +26,7 @@ change following line, if exists
 
 seopanel/install/install.class.php   +545
 
-### copy Quick web proxy plugin before creating seo panel zip file
+### copy Quick web proxy plugin & seo diary plugin before creating seo panel zip file
 
 ### Remove .git files
 
