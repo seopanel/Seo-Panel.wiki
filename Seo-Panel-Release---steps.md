@@ -28,17 +28,17 @@ seopanel/install/install.class.php   +545
 
 ### copy Quick web proxy plugin & seo diary plugin before creating seo panel zip file
 
-cd seopanel_code/
-mkdir version.4.1.0
-cd version.4.1.0/
-git clone https://github.com/seopanel/Seo-Panel.git
-cp -r Seo-Panel/ seopanel
-cd seopanel/
-cd plugins/
-git clone https://github.com/seopanel/SeoDiary.git
-git clone https://github.com/seopanel/QuickWebProxy.git
-cd ..
-rm -rf `find . -iname ".git*"`
+`cd seopanel_code/`
+`mkdir version.4.1.0`
+`cd version.4.1.0/`
+`git clone https://github.com/seopanel/Seo-Panel.git`
+`cp -r Seo-Panel/ seopanel`
+`cd seopanel/`
+`cd plugins/`
+`git clone https://github.com/seopanel/SeoDiary.git`
+`git clone https://github.com/seopanel/QuickWebProxy.git`
+`cd ..`
+`rm -rf `find . -iname ".git*"``
 
 
 
