@@ -11,6 +11,13 @@
 `translators`
 `languages`
 
+change following line, if exists
+
+/*!40101 SET NAMES utf8mb4 */;
+
+/*!40101 SET NAMES utf8 */;
+
+
 ### Copy changes from upgrade.sql to seopanel.sql
 
 ### Remove texts changes from upgrade.sql
