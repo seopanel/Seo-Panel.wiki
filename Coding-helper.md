@@ -7,7 +7,8 @@
 
 4) Debug crawling 
 
-`$debugFile = SP_TMPPATH . "/test.html";
+```php
+                        $debugFile = SP_TMPPATH . "/test.html";
 			$handle = fopen($debugFile,"w");
 			echo fwrite($handle, $smContentInfo['page']);
 			fclose($handle);
@@ -15,4 +16,5 @@
 			
 			$handle = fopen($debugFile, "r");
 			$smContentInfo['page'] = fread($handle, filesize($debugFile));
-			fclose($handle);`
+			fclose($handle);
+```
