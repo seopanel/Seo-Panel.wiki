@@ -10,7 +10,7 @@
 ```php
                         $debugFile = SP_TMPPATH . "/test.html";
 			$handle = fopen($debugFile,"w");
-			echo fwrite($handle, $smContentInfo['page']);
+			fwrite($handle, $smContentInfo['page']);
 			fclose($handle);
 			exit;
 			
