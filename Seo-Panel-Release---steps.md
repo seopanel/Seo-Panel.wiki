@@ -30,9 +30,9 @@ seopanel/install/install.class.php   +545
 
 `cd seopanel_code/`
 
-`mkdir version.4.9.0`
+`mkdir version.4.11.0`
 
-`cd version.4.9.0/`
+`cd version.4.11.0/`
 
 `git clone https://github.com/seopanel/Seo-Panel.git`
 
@@ -53,4 +53,4 @@ seopanel/install/install.class.php   +545
 
 ### Testing
 
-    `rm -rf seopanel;cp -r seopanel_code/version.4.9.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
+    `rm -rf seopanel;cp -r seopanel_code/version.4.11.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
