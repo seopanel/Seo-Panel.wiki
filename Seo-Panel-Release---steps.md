@@ -54,5 +54,5 @@ seopanel/install/install.class.php   +545
     rm -rf `find . -iname ".git*"`
 
 ### Testing
-
-    `rm -rf seopanel;cp -r seopanel_code/version.4.11.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
+    `cd /opt/lampp/htdocs/`
+    `rm -rf seopanel;cp -r seopanel_code/version.4.12.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
