@@ -55,4 +55,6 @@ seopanel/install/install.class.php   +545
 
 ### Testing
     `cd /opt/lampp/htdocs/`
+
+
     `rm -rf seopanel;cp -r seopanel_code/version.4.12.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
