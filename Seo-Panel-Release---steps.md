@@ -30,9 +30,9 @@ seopanel/install/install.class.php   +545
 
 `cd seopanel_code/`
 
-`mkdir version.4.11.0`
+`mkdir version.4.12.0`
 
-`cd version.4.11.0/`
+`cd version.4.12.0/`
 
 `git clone https://github.com/seopanel/Seo-Panel.git`
 
