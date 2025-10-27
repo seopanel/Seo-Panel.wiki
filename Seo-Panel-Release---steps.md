@@ -40,6 +40,8 @@ seopanel/install/install.class.php   +545
 
 `cd seopanel/`
 
+`rm data/sp.sql data/test.php`
+
 `cd plugins/`
 
 `git clone https://github.com/seopanel/SeoDiary.git`
