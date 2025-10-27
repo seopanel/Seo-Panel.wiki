@@ -48,6 +48,7 @@ seopanel/install/install.class.php   +545
 
 `git clone https://github.com/seopanel/QuickWebProxy.git`
 
+`cd ../`
 
 ### Remove .git files
 
