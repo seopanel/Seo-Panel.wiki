@@ -40,7 +40,7 @@ seopanel/install/install.class.php   +545
 
 `cd seopanel/`
 
-`rm data/sp.sql data/test.php`
+`rm data/sp.sql data/test.php CLAUDE.md`
 
 `cd plugins/`
 
