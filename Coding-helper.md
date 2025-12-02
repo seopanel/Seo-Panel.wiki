@@ -21,7 +21,7 @@
 5) Created & updated columns in table by with out updating the values
 
 ```php
-ALTER TABLE `nl_subscribers`
-  ADD COLUMN `created` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP AFTER `error_code`,
+ALTER TABLE `ld_backlinks`
+  ADD COLUMN `created` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
   ADD COLUMN `updated` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP AFTER `created`;
 ```
