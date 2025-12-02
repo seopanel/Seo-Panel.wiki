@@ -18,3 +18,10 @@
 			$smContentInfo['page'] = fread($handle, filesize($debugFile));
 			fclose($handle);
 ```
+5) Created & updated columns in table by with out updating the values
+
+```php
+ALTER TABLE `nl_subscribers`
+  ADD COLUMN `created` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP AFTER `error_code`,
+  ADD COLUMN `updated` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP AFTER `created`;
+```
