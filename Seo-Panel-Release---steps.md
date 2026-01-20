@@ -1,8 +1,8 @@
 ### Copy template changes from classic to simple theme
 
-    cd seopanel/themes
+cd seopanel/themes
 
-    cp -r classic/views/* simple/views/
+cp -r classic/views/* simple/views/
 
 
 ### Export language tables from translator
@@ -30,9 +30,9 @@ seopanel/install/install.class.php   +545
 
 `cd seopanel_code/`
 
-`mkdir version.5.0.0`
+`mkdir version.5.1.0`
 
-`cd version.5.0.0/`
+`cd version.5.1.0/`
 
 `git clone https://github.com/seopanel/Seo-Panel.git`
 
@@ -52,10 +52,10 @@ seopanel/install/install.class.php   +545
 
 ### Remove .git files
 
-    rm -rf `find . -iname ".git*"`
+rm -rf `find . -iname ".git*"`
 
 ### Testing
 
 `cd /opt/lampp/htdocs/`
 
-`rm -rf seopanel;cp -r seopanel_code/version.5.0.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
+`rm -rf seopanel;cp -r seopanel_code/version.5.1.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
