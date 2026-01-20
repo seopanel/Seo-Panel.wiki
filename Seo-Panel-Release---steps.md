@@ -28,27 +28,27 @@ seopanel/install/install.class.php   +545
 
 ### copy Quick web proxy plugin & seo diary plugin before creating seo panel zip file
 
-`cd seopanel_code/`
+    `cd seopanel_code/`
 
-`mkdir version.5.1.0`
+    `mkdir version.5.1.0`
 
-`cd version.5.1.0/`
+    `cd version.5.1.0/`
 
-`git clone https://github.com/seopanel/Seo-Panel.git`
+    `git clone https://github.com/seopanel/Seo-Panel.git`
 
-`cp -r Seo-Panel/ seopanel`
+    `cp -r Seo-Panel/ seopanel`
 
-`cd seopanel/`
+    `cd seopanel/`
 
-`rm data/sp.sql data/test.php CLAUDE.md`
+    `rm data/sp.sql data/test.php CLAUDE.md`
 
-`cd plugins/`
+    `cd plugins/`
 
-`git clone https://github.com/seopanel/SeoDiary.git`
+    `git clone https://github.com/seopanel/SeoDiary.git`
 
-`git clone https://github.com/seopanel/QuickWebProxy.git`
+    `git clone https://github.com/seopanel/QuickWebProxy.git`
 
-`cd ../`
+    `cd ../`
 
 ### Remove .git files
 
@@ -56,6 +56,6 @@ seopanel/install/install.class.php   +545
 
 ### Testing
 
-`cd /opt/lampp/htdocs/`
+    `cd /opt/lampp/htdocs/`
 
-`rm -rf seopanel;cp -r seopanel_code/version.5.1.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
+    `rm -rf seopanel;cp -r seopanel_code/version.5.1.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/`
