@@ -52,7 +52,7 @@ seopanel/install/install.class.php   +545
 
 ### Remove .git files
 
-`rm -rf  `find . -iname ".git*"``
+    rm -rf  `find . -iname ".git*"`
 
 ### Testing
 
