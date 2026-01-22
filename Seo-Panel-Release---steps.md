@@ -47,35 +47,20 @@ step 5
 
     cp -r Seo-Panel/ seopanel
 
-step 6
-
     cd seopanel/
-
-step 7
 
     rm data/sp.sql data/test.php CLAUDE.md
 
-step 8
-
     cd plugins/
-
-step 9
 
     git clone https://github.com/seopanel/SeoDiary.git
 
-step 10
-
     git clone https://github.com/seopanel/QuickWebProxy.git
-
-step 11
 
     cd ../
 
-step 12
-
-### Remove .git files
-
     rm -rf  `find . -iname ".git*"`
+
 
 ### Testing
 
