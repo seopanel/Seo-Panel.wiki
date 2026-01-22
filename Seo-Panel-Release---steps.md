@@ -62,6 +62,7 @@ step 5
     rm -rf  `find . -iname ".git*"`
 
 
+
 ### Testing
 
     cd /opt/lampp/htdocs/
