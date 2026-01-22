@@ -44,6 +44,7 @@ step 4
     git clone https://github.com/seopanel/Seo-Panel.git
 
 step 5
+    rm -rf seopanel
 
     cp -r Seo-Panel/ seopanel
 
