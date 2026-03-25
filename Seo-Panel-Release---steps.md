@@ -33,11 +33,11 @@ step 1
 
 step 2
 
-    mkdir version.5.1.0
+    mkdir version.6.0.0
 
 step 3
 
-    cd version.5.1.0/
+    cd version.6.0.0/
 
 step 4
 
@@ -71,4 +71,4 @@ step 5
 
 step 2
 
-    rm -rf seopanel;cp -r seopanel_code/version.5.1.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/
+    rm -rf seopanel;cp -r seopanel_code/version.6.0.0/seopanel/ .;chmod 666 seopanel/config/sp-config.php;chmod -R 777 seopanel/tmp/
